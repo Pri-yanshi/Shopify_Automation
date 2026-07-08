@@ -8,6 +8,7 @@ import pytest
 def url_details(request):
     ch_option = webdriver.ChromeOptions()
     ch_option.add_experimental_option('detach',True)
+    ch_option.add_argument('--headless')
     driver=webdriver.Chrome(options=ch_option)
     driver.maximize_window()
     yield driver
