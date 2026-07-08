@@ -1,0 +1,16 @@
+from selenium import webdriver
+from selenium.webdriver.chrome.service import Service
+from webdriver_manager.chrome import ChromeDriverManager
+import pytest
+
+
+@pytest.fixture(scope="function")
+def url_details(request):
+    ch_option = webdriver.ChromeOptions()
+    ch_option.add_experimental_option('detach',True)
+    driver=webdriver.Chrome(options=ch_option)
+    driver.maximize_window()
+    yield driver
+    driver.close()
+
+
