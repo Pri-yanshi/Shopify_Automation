@@ -21,8 +21,8 @@ class Home:
         self.driver.find_element(By.CSS_SELECTOR, "div[id='breadcrumb'] span[itemprop='title']").click()
 
     def search_page(self):
-        search=Search(self.driver)
-        return search.click_search()
+        return Search(self.driver)
+
 
     def sign_up(self,firstname, lastname, email, password):
         sign=Signup(self.driver)

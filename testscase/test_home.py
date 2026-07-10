@@ -2,6 +2,7 @@ import pytest
 from pages.home import Home
 from testdata.SignupData import signup_test_data
 from testdata.loginData import login_test_data
+from testdata.searchData import search_data
 
 
 def test_home_page(url_details):
@@ -36,8 +37,21 @@ def test_login_page(url_details,email,password):
 
 #Login Page End
 
-def test_search_page(url_details):
+# search_Page Start
+@pytest.mark.parametrize("product",search_data)
+
+def test_search_page(url_details,product):
     home2= Home(url_details)
     home2.open_home_page()
-    home2.search_page()
+    search=home2.search_page()
+    search.click_search(product)
+    actual=search.validate_search()
+    if product == "":
+        assert "No search performed" in actual
+    else:
+        assert "No results found" or "Showing results for" in actual
+        assert product in actual
+
+
+#End Search_page
 

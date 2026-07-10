@@ -5,18 +5,13 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="946c72a7-11ea-46b7-be10-dd9c13f89412" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/Shopify E-Commerce Automation Framework.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/conftest.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pages/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pages/home.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pages/login.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pages/signup.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pytest.ini" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/testscase/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/testdata/searchData.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/conftest.py" beforeDir="false" afterPath="$PROJECT_DIR$/conftest.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/home.py" beforeDir="false" afterPath="$PROJECT_DIR$/pages/home.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/search.py" beforeDir="false" afterPath="$PROJECT_DIR$/pages/search.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/testscase/test_home.py" beforeDir="false" afterPath="$PROJECT_DIR$/testscase/test_home.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -51,10 +46,10 @@
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;
   }
 }</component>
-  <component name="RunManager" selected="Python tests.Python tests for testscase.test_home.test_login_page">
+  <component name="RunManager" selected="Python tests.Python tests for testscase.test_home.test_search_page">
     <configuration name="Python tests for testscase.test_home.test_home_page" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
       <module name="Shopify E-Commerce Automation Framework" />
       <option name="ENV_FILES" value="" />
@@ -117,9 +112,9 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Python tests.Python tests for testscase.test_home.test_search_page" />
         <item itemvalue="Python tests.Python tests for testscase.test_home.test_login_page" />
         <item itemvalue="Python tests.Python tests for testscase.test_home.test_sign_up_page" />
-        <item itemvalue="Python tests.Python tests for testscase.test_home.test_search_page" />
         <item itemvalue="Python tests.Python tests for testscase.test_home.test_home_page" />
       </list>
     </recent_temporary>
