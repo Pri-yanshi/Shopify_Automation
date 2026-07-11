@@ -8,7 +8,7 @@ import pytest
 def url_details(request):
     ch_option = webdriver.ChromeOptions()
     ch_option.add_experimental_option('detach',True)
-    # ch_option.add_argument('--headless')
+    ch_option.add_argument('--headless')
     ch_option.add_argument("--no-sandbox")
     ch_option.add_argument("--disable-dev-shm-usage")
     ch_option.add_argument("--window-size=1920,1080")
